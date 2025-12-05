@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mochila Moncayo 30L - La Cesta del Moncayo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-detalle">
+<header class="cabecera">
+    <div class="cabecera-contenido">
+        <a href="index.html" class="logo-enlace">
+            <div class="logo">
+                <img src="logo-cesta-moncayo.png" alt="Logo de La Cesta del Moncayo" class="logo-imagen">
+                <span class="logo-texto">La Cesta del Moncayo</span>
+            </div>
+        </a>
+
+
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul class="lista-navegacion">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#categorias">Categorías</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="cesta" aria-label="Productos en la cesta">
+            <span class="icono-cesta" aria-hidden="true">🧺</span>
+            <span class="texto-cesta">Cesta</span>
+            <span class="contador-cesta" id="contadorCesta">0</span>
+        </div>
+    </div>
+</header>
+
+
+    <main class="detalle-contenedor">
+        <!-- Contenido principal del producto -->
+        <article class="detalle-producto">
+            <div class="detalle-imagen">
+                <img src="imagenes/mochila-moncayo-30l.jpg"
+                     alt="Mochila senderista Moncayo de 30 litros en color verde"
+                     class="detalle-imagen-principal">
+            </div>
+
+            <div class="detalle-informacion">
+                <h1>Mochila senderista "Moncayo 30L"</h1>
+                <p class="detalle-resumen">
+                    Mochila cómoda y versátil para rutas de un día, con suficiente espacio para agua,
+                    ropa de abrigo y comida.
+                </p>
+
+                <p class="detalle-precio">
+                    54,90 €
+                    <span class="detalle-etiqueta oferta-detalle">Antes 64,90 €</span>
+                </p>
+
+                <p class="detalle-disponibilidad">Disponibilidad: <strong>En stock</strong></p>
+
+                <div class="detalle-valoraciones" aria-label="Valoración media del producto">
+                    <span aria-hidden="true">★ ★ ★ ★ ★</span>
+                    <span class="detalle-valoraciones-texto">5 / 5 (18 opiniones)</span>
+                </div>
+
+                <ul class="detalle-lista">
+                    <li>Capacidad aproximada de 30 litros.</li>
+                    <li>Espalda acolchada y transpirable.</li>
+                    <li>Bolsillo frontal y dos bolsillos laterales para botellas.</li>
+                    <li>Cintas ajustables en pecho y cintura.</li>
+                    <li>Funda interior para bolsa de hidratación.</li>
+                </ul>
+
+                <p class="detalle-descripcion-larga">
+                    En esta ficha he querido destacar la información técnica sin saturar al usuario.
+                    Los puntos clave aparecen en una lista corta, seguida de un texto más largo para
+                    quien quiera leer más detalles. El botón de añadir a la cesta es claro y tiene
+                    suficiente espacio alrededor para que sea fácil pulsarlo en móvil.
+                </p>
+
+                <button class="boton-principal boton-cesta" data-producto="Mochila Moncayo 30L">
+                    Añadir a la cesta
+                </button>
+                <p class="mensaje-anadido" aria-live="polite"></p>
+
+                <p class="detalle-volver">
+                    <a href="index.html#categorias">← Volver a la tienda</a>
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="pie pie-detalle">
+        <p class="pie-copy">© 2025 La Cesta del Moncayo · Proyecto académico</p>
+    </footer>
+
+    <script src="principal.js"></script>
+</body>
+</html>

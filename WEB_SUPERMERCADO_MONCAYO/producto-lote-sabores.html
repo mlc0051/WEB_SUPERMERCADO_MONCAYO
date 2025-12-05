@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lote Sabores del Moncayo - La Cesta del Moncayo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-detalle">
+<header class="cabecera">
+    <div class="cabecera-contenido">
+        <a href="index.html" class="logo-enlace">
+            <div class="logo">
+                <img src="logo-cesta-moncayo.png" alt="Logo de La Cesta del Moncayo" class="logo-imagen">
+                <span class="logo-texto">La Cesta del Moncayo</span>
+            </div>
+        </a>
+
+
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul class="lista-navegacion">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#categorias">Categorías</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="cesta" aria-label="Productos en la cesta">
+            <span class="icono-cesta" aria-hidden="true">🧺</span>
+            <span class="texto-cesta">Cesta</span>
+            <span class="contador-cesta" id="contadorCesta">0</span>
+        </div>
+    </div>
+</header>
+
+
+    <main class="detalle-contenedor">
+        <!-- Contenido principal del producto -->
+        <article class="detalle-producto">
+            <div class="detalle-imagen">
+                <img src="imagenes/lote-sabores-moncayo.jpg"
+                     alt="Lote regalo Sabores del Moncayo con productos típicos"
+                     class="detalle-imagen-principal">
+            </div>
+
+            <div class="detalle-informacion">
+                <h1>Lote regalo "Sabores del Moncayo"</h1>
+                <p class="detalle-resumen">
+                    Lote pensado para regalar o para disfrutar en casa de los sabores más típicos de la zona.
+                </p>
+
+                <p class="detalle-precio">
+                    39,90 €
+                    <span class="detalle-etiqueta">Envío gratuito a partir de 60 €</span>
+                </p>
+
+                <p class="detalle-disponibilidad">Disponibilidad: <strong>En stock</strong></p>
+
+                <div class="detalle-valoraciones" aria-label="Valoración media del producto">
+                    <span aria-hidden="true">★ ★ ★ ★ ☆</span>
+                    <span class="detalle-valoraciones-texto">4,5 / 5 (32 opiniones)</span>
+                </div>
+
+                <ul class="detalle-lista">
+                    <li>Queso curado de cabra (pieza pequeña).</li>
+                    <li>Embutido artesano (chorizo y salchichón).</li>
+                    <li>Miel de flores del Moncayo.</li>
+                    <li>Mermelada de frutos rojos.</li>
+                    <li>Presentado en cesta de madera reutilizable.</li>
+                </ul>
+
+                <p class="detalle-descripcion-larga">
+                    He elegido este lote como producto destacado porque resume muy bien la idea de la tienda:
+                    productos sencillos, de cercanía y con un toque especial para regalar. El diseño de la
+                    ficha intenta ser claro, mostrando el contenido del lote, el precio y la disponibilidad
+                    sin obligar al usuario a hacer scroll innecesario.
+                </p>
+
+                <button class="boton-principal boton-cesta" data-producto="Lote Sabores del Moncayo">
+                    Añadir a la cesta
+                </button>
+                <p class="mensaje-anadido" aria-live="polite"></p>
+
+                <p class="detalle-volver">
+                    <a href="index.html#categorias">← Volver a la tienda</a>
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="pie pie-detalle">
+        <p class="pie-copy">© 2025 La Cesta del Moncayo · Proyecto académico</p>
+    </footer>
+
+    <script src="principal.js"></script>
+</body>
+</html>

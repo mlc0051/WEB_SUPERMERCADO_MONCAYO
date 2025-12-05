@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cesta del Moncayo - Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Cabecera principal con logo, nombre y menú -->
+    <header class="cabecera">
+        <div class="cabecera-contenido">
+            <a href="index.html" class="logo-enlace">
+                <div class="logo">
+                    <img src="logo-cesta-moncayo.png" alt="Logo de La Cesta del Moncayo" class="logo-imagen">
+                    <span class="logo-texto">La Cesta del Moncayo</span>
+                </div>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+                <ul class="lista-navegacion">
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="index.html#categorias">Categorías</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="cesta" aria-label="Productos en la cesta">
+                <span class="icono-cesta" aria-hidden="true">🧺</span>
+                <span class="texto-cesta">Cesta</span>
+                <span class="contador-cesta" id="contadorCesta">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <!-- Banner principal mejorado -->
+        <section class="banner-principal">
+            <div class="banner-contenido">
+                <p class="banner-etiqueta">Productos de la tierra · Trato cercano</p>
+                <h1>Sabores y detalles del Moncayo, directos a tu casa</h1>
+                <p class="banner-texto">
+                    Lotes artesanos, productos de la sierra y artículos para disfrutar de las rutas.
+                    Una tienda pequeña, pensada para hacer las cosas con calma y cuidado.
+                </p>
+                <div class="banner-botones">
+                    <a href="#categorias" class="boton-principal">Ver productos</a>
+                    <a href="contacto.html" class="boton-secundario">Habla con nosotros</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banda de información rápida -->
+        <section class="banda-informacion" aria-label="Ventajas principales de la tienda">
+            <div class="banda-item">
+                <span class="banda-icono" aria-hidden="true">🚚</span>
+                <div>
+                    <h2>Envío rápido</h2>
+                    <p>Preparación de pedidos en 24-48 horas.</p>
+                </div>
+            </div>
+            <div class="banda-item">
+                <span class="banda-icono" aria-hidden="true">🌿</span>
+                <div>
+                    <h2>Productos seleccionados</h2>
+                    <p>Prioridad a productores pequeños y locales.</p>
+                </div>
+            </div>
+            <div class="banda-item">
+                <span class="banda-icono" aria-hidden="true">🤝</span>
+                <div>
+                    <h2>Atención cercana</h2>
+                    <p>Si tienes dudas, respondemos de forma directa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos destacados -->
+        <section class="seccion" aria-labelledby="titulo-destacados">
+            <div class="seccion-cabecera">
+                <h2 id="titulo-destacados">Productos destacados</h2>
+                <p>Dos recomendaciones para empezar a conocer la tienda.</p>
+            </div>
+
+            <div class="rejilla-destacados">
+                <!-- Producto destacado 1 -->
+                <article class="tarjeta-producto tarjeta-destacada">
+                    <div class="tarjeta-imagen-contenedor">
+                        <span class="etiqueta-destacado">Recomendado</span>
+                        <img src="imagenes/lote-sabores-moncayo.jpg"
+                             alt="Lote regalo Sabores del Moncayo con productos típicos"
+                             class="tarjeta-imagen">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Lote regalo "Sabores del Moncayo"</h3>
+                        <p class="tarjeta-descripcion">
+                            Una selección de queso curado, embutido artesano, miel y mermelada
+                            para regalar o compartir en familia.
+                        </p>
+                        <p class="tarjeta-precio">39,90 €</p>
+                        <p class="tarjeta-disponibilidad">En stock · Envío en 48 h</p>
+                        <div class="tarjeta-acciones">
+                            <a href="producto-lote-sabores.html" class="boton-secundario">
+                                Ver detalle
+                            </a>
+                            <button class="boton-cesta" data-producto="Lote Sabores del Moncayo">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Producto destacado 2 -->
+                <article class="tarjeta-producto tarjeta-destacada">
+                    <div class="tarjeta-imagen-contenedor">
+                        <span class="etiqueta-destacado oferta">Oferta</span>
+                        <img src="imagenes/mochila-moncayo-30l.jpg"
+                             alt="Mochila senderista Moncayo de 30 litros en color verde"
+                             class="tarjeta-imagen">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h3>Mochila senderista "Moncayo 30L"</h3>
+                        <p class="tarjeta-descripcion">
+                            Mochila ligera y resistente, pensada para rutas de un día por la sierra,
+                            con respaldo cómodo y múltiples bolsillos.
+                        </p>
+                        <p class="tarjeta-precio">
+                            54,90 €
+                            <span class="precio-antiguo">64,90 €</span>
+                        </p>
+                        <p class="tarjeta-disponibilidad">En stock · Apta para equipaje de mano</p>
+                        <div class="tarjeta-acciones">
+                            <a href="producto-mochila-moncayo.html" class="boton-secundario">
+                                Ver detalle
+                            </a>
+                            <button class="boton-cesta" data-producto="Mochila Moncayo 30L">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de por qué comprar aquí -->
+        <section class="seccion seccion-motivos">
+            <div class="seccion-cabecera">
+                <h2>¿Por qué La Cesta del Moncayo?</h2>
+                <p>Intento que la tienda sea pequeña, clara y honesta, tanto en lo que se vende como en cómo se muestra.</p>
+            </div>
+            <div class="rejilla-motivos">
+                <article class="motivo">
+                    <h3>Cuidado en los detalles</h3>
+                    <p>
+                        Cada ficha de producto intenta contar algo más que el precio: para qué sirve,
+                        cómo se puede usar y qué tiene de especial.
+                    </p>
+                </article>
+                <article class="motivo">
+                    <h3>Diseño sencillo y accesible</h3>
+                    <p>
+                        He evitado recargar la web para que sea fácil de usar desde un móvil y
+                        para que cualquier persona pueda navegar sin liarse.
+                    </p>
+                </article>
+                <article class="motivo">
+                    <h3>Enfoque local</h3>
+                    <p>
+                        La idea gira en torno al Moncayo: sus productos, sus rutas y la forma
+                        de vivir la zona con calma.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Categorías y productos -->
+        <section id="categorias" class="seccion">
+            <div class="seccion-cabecera">
+                <h2>Categorías</h2>
+                <p>Explora los productos organizados según el momento en el que los vas a disfrutar.</p>
+            </div>
+
+            <!-- Categoría Desayunos y meriendas -->
+            <section class="categoria">
+                <h3 class="categoria-titulo">Desayunos y meriendas</h3>
+                <div class="rejilla-productos">
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/cafe-artesano-moncayo.jpg"
+                             alt="Paquete de café molido artesano del Moncayo"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Café molido artesano</h4>
+                            <p class="tarjeta-descripcion">
+                                Mezcla suave y aromática, ideal para empezar el día con calma.
+                            </p>
+                            <p class="tarjeta-precio">6,50 €</p>
+                            <button class="boton-cesta" data-producto="Café molido artesano">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/tostadas-pan-pueblo.jpg"
+                             alt="Tostadas de pan de pueblo crujiente en una tabla de madera"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Tostadas de pan de pueblo</h4>
+                            <p class="tarjeta-descripcion">
+                                Rebanadas crujientes, perfectas para acompañar con mermelada o aceite.
+                            </p>
+                            <p class="tarjeta-precio">3,20 €</p>
+                            <button class="boton-cesta" data-producto="Tostadas de pan de pueblo">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/mermelada-frutos-rojos-moncayo.jpg"
+                             alt="Tarro de mermelada de frutos rojos del Moncayo"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Mermelada de frutos rojos</h4>
+                            <p class="tarjeta-descripcion">
+                                Mermelada elaborada con frutos de temporada, sin conservantes añadidos.
+                            </p>
+                            <p class="tarjeta-precio">4,80 €</p>
+                            <button class="boton-cesta" data-producto="Mermelada de frutos rojos">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoría Productos de la tierra -->
+            <section class="categoria">
+                <h3 class="categoria-titulo">Productos de la tierra</h3>
+                <div class="rejilla-productos">
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/queso-curado-moncayo.jpg"
+                             alt="Queso curado de cabra del Moncayo sobre tabla de madera"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Queso curado de cabra</h4>
+                            <p class="tarjeta-descripcion">
+                                Queso intenso y aromático, perfecto para tapas y tablas de queso.
+                            </p>
+                            <p class="tarjeta-precio">11,90 €</p>
+                            <button class="boton-cesta" data-producto="Queso curado de cabra">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/embutido-artesano-moncayo.jpg"
+                             alt="Tabla con embutido artesano del Moncayo"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Embutido artesano</h4>
+                            <p class="tarjeta-descripcion">
+                                Lote de chorizo y salchichón curados lentamente en la sierra.
+                            </p>
+                            <p class="tarjeta-precio">9,90 €</p>
+                            <button class="boton-cesta" data-producto="Embutido artesano">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/miel-artesana-moncayo.jpg"
+                             alt="Tarro de miel artesana de flores del Moncayo"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Miel artesana de flores</h4>
+                            <p class="tarjeta-descripcion">
+                                Miel densa y aromática, ideal para infusiones y tostadas.
+                            </p>
+                            <p class="tarjeta-precio">7,30 €</p>
+                            <button class="boton-cesta" data-producto="Miel artesana de flores">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoría Ruta y senderismo -->
+            <section class="categoria">
+                <h3 class="categoria-titulo">Ruta y senderismo</h3>
+                <div class="rejilla-productos">
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/cantimplora-acero-moncayo.jpg"
+                             alt="Cantimplora de acero inoxidable apoyada sobre una roca"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Cantimplora de acero inoxidable</h4>
+                            <p class="tarjeta-descripcion">
+                                Mantiene la bebida fresca durante horas, resistente y ligera.
+                            </p>
+                            <p class="tarjeta-precio">15,90 €</p>
+                            <button class="boton-cesta" data-producto="Cantimplora de acero inoxidable">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/bastones-trekking-moncayo.jpg"
+                             alt="Bastones de trekking ajustables en un sendero de montaña"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Bastones de trekking ajustables</h4>
+                            <p class="tarjeta-descripcion">
+                                Bastones ligeros con cierre rápido, adaptables a diferentes alturas.
+                            </p>
+                            <p class="tarjeta-precio">29,90 €</p>
+                            <button class="boton-cesta" data-producto="Bastones de trekking">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Categoría Hogar y regalo -->
+            <section class="categoria">
+                <h3 class="categoria-titulo">Hogar y regalo</h3>
+                <div class="rejilla-productos">
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/vela-aromatica-moncayo.jpg"
+                             alt="Vela aromática de madera y resina sobre una mesa"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Vela aromática del Moncayo</h4>
+                            <p class="tarjeta-descripcion">
+                                Aroma suave a madera y resina, perfecta para crear ambiente.
+                            </p>
+                            <p class="tarjeta-precio">12,50 €</p>
+                            <button class="boton-cesta" data-producto="Vela aromática del Moncayo">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <img src="imagenes/taza-ceramica-moncayo.jpg"
+                             alt="Taza de cerámica con ilustración del Moncayo"
+                             class="tarjeta-imagen">
+                        <div class="tarjeta-contenido">
+                            <h4>Taza de cerámica "Moncayo"</h4>
+                            <p class="tarjeta-descripcion">
+                                Taza hecha a mano, apta para lavavajillas y microondas.
+                            </p>
+                            <p class="tarjeta-precio">9,50 €</p>
+                            <button class="boton-cesta" data-producto="Taza de cerámica Moncayo">
+                                Añadir a la cesta
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <!-- Opiniones de clientes -->
+        <section class="seccion seccion-opiniones">
+            <div class="seccion-cabecera">
+                <h2>Opiniones de clientes</h2>
+                <p>Comentarios ficticios, pero sirven para darle un toque más realista al proyecto.</p>
+            </div>
+            <div class="rejilla-opiniones">
+                <article class="opinion">
+                    <p class="opinion-texto">
+                        “Pedimos un lote para regalar y quedó muy bien. Llegó rápido y todo venía bien protegido.”
+                    </p>
+                    <p class="opinion-autor">Marta · Zaragoza</p>
+                </article>
+                <article class="opinion">
+                    <p class="opinion-texto">
+                        “La mochila del Moncayo me ha servido para varias rutas. Cómoda y con muchos bolsillos.”
+                    </p>
+                    <p class="opinion-autor">Luis · Tudela</p>
+                </article>
+                <article class="opinion">
+                    <p class="opinion-texto">
+                        “Me gusta que la web sea sencilla. Entro, veo el producto y en dos clics lo tengo en la cesta.”
+                    </p>
+                    <p class="opinion-autor">Ana · Soria</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="contacto" class="pie">
+        <div class="pie-contenido">
+            <div>
+                <h3>Contacto</h3>
+                <p>Correo: info@lacestadelmoncayo.com</p>
+                <p>Teléfono: 600 000 000</p>
+                <p><a href="contacto.html">Ir a la página de contacto</a></p>
+            </div>
+            <div>
+                <h3>Información</h3>
+                <p>Proyecto académico de Diseño de Interfaces Web.</p>
+                <p>Contenido y precios simulados.</p>
+            </div>
+            <div>
+                <h3>Enlaces rápidos</h3>
+                <p><a href="#inicio">Volver al inicio</a></p>
+                <p><a href="#categorias">Ver categorías</a></p>
+            </div>
+        </div>
+        <p class="pie-copy">© 2025 La Cesta del Moncayo</p>
+    </footer>
+
+    <!-- Botón para volver arriba -->
+    <button id="botonArriba" class="boton-arriba" aria-label="Volver al inicio de la página">
+        ↑
+    </button>
+
+    <script src="principal.js"></script>
+</body>
+</html>

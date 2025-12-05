@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - La Cesta del Moncayo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-detalle">
+    <header class="cabecera">
+        <div class="cabecera-contenido">
+            <a href="index.html" class="logo-enlace">
+                <div class="logo">
+                    <img src="logo-cesta-moncayo.png" alt="Logo de La Cesta del Moncayo" class="logo-imagen">
+                    <span class="logo-texto">La Cesta del Moncayo</span>
+                </div>
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+                <ul class="lista-navegacion">
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="index.html#categorias">Categorías</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="cesta" aria-label="Productos en la cesta">
+                <span class="icono-cesta" aria-hidden="true">🧺</span>
+                <span class="texto-cesta">Cesta</span>
+                <span class="contador-cesta" id="contadorCesta">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="detalle-contenedor">
+        <section class="contacto-principal">
+            <div class="contacto-texto">
+                <h1>Contacto</h1>
+                <p>
+                    Esta página sirve como ejemplo de cómo podría ser el formulario de contacto
+                    de la tienda. La idea es que el usuario tenga un sitio claro para hacer
+                    consultas sobre pedidos, productos o dudas generales.
+                </p>
+
+                <form class="contacto-formulario">
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="tucorreo@example.com">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="asunto">Asunto</label>
+                        <input type="text" id="asunto" name="asunto" placeholder="Consulta sobre un pedido, producto...">
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos en qué podemos ayudarte"></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-principal">
+                        Enviar mensaje
+                    </button>
+                    <p class="texto-formulario-nota">
+                        (En este proyecto el formulario es solo de ejemplo, no se envía realmente).
+                    </p>
+                </form>
+            </div>
+
+            <aside class="contacto-lateral">
+                <h2>Cómo trabajamos</h2>
+                <p>
+                    La idea de la tienda es mantener una comunicación cercana y clara. Si esto fuera
+                    un proyecto real, aquí aparecerían los datos de contacto reales, horarios y quizá
+                    un pequeño mapa con la ubicación.
+                </p>
+                <ul class="contacto-lista">
+                    <li><strong>Correo:</strong> info@lacestadelmoncayo.com</li>
+                    <li><strong>Teléfono:</strong> 600 000 000</li>
+                    <li><strong>Horario:</strong> Lunes a viernes, mañanas y tardes.</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="pie pie-detalle">
+        <p class="pie-copy">© 2025 La Cesta del Moncayo · Página de contacto · Proyecto académico</p>
+    </footer>
+
+    <button id="botonArriba" class="boton-arriba" aria-label="Volver al inicio de la página">
+        ↑
+    </button>
+
+    <script src="principal.js"></script>
+</body>
+</html>
